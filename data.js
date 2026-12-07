@@ -37,7 +37,7 @@ export const resumeData = {
     {
       title: "RoboParty Lab · INTACT2Real & RoboHome Benchmark Generation",
       role: "VLA Algorithm Intern · WAM Group (2026.7 - Present)",
-      desc: "Participated in the INTACT project, building INTACT2Real (a JEPA-WAM Sim2Real system for dual-arm manipulation on RoboTwin 2.0 and PiPER) and INTACT Real2Sim data collection. Responsible for RoboParty's self-developed benchmark generation project using agents for automated high-fidelity robot training environment generation and verification; co-led RoboHome, a whole-home simulation scene and motion/trajectory generation framework for humanoid long-horizon loco-manipulation (CVPR 2027 submission, Co-first Author, 2nd)."
+      desc: "Participated in the INTACT project, building INTACT2Real (a JEPA-WAM Sim2Real system for dual-arm manipulation on RoboTwin 2.0 and PiPER) and INTACT Real2Sim data collection. Co-led open-sourced RoboHome (CVPR 2027 submission, Co-first Author, 2nd; https://roboparty.github.io/RoboHome | https://github.com/Roboparty/RoboHome | https://arxiv.org/pdf/2611.37700): 20k+ interactive whole-home scenes with 120k+ native-scale 3D assets, 91.7% generation success rate (0.2% collision rate), USD+JSON export for Isaac Sim, and 60k+ long-horizon trajectories across 6 task types on RP1, G1, and Luna."
     },
     {
       title: "Institute of Automation, Chinese Academy of Sciences · PiStar",

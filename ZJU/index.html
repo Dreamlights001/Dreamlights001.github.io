@@ -425,14 +425,21 @@
                 </div>
                 <div class="card" id="robohome-project">
                     <div class="card-header">
-                        <div class="card-title" data-i18n="robohome_name">RoboHome</div>
-                        <div class="card-meta" data-i18n="robohome_meta">Humanoid Scene & Motion Generation · CVPR 2027 (Under Review)</div>
+                        <div class="card-title">
+                            <a href="https://roboparty.github.io/RoboHome" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:10px;">
+                                <span data-i18n="robohome_name">RoboHome</span> <i class="fas fa-external-link-alt" style="font-size:0.8rem;"></i>
+                            </a>
+                        </div>
+                        <div class="card-meta" data-i18n="robohome_meta">Humanoid Scene & Motion Generation · Open-Source · CVPR 2027 (Under Review)</div>
                     </div>
-                    <p style="margin-bottom:10px; font-size:0.95rem; color:#555;" data-i18n="robohome_desc">Co-led RoboHome (Co-first Author, 2nd), a whole-home simulation scene and motion/trajectory generation framework for humanoid long-horizon loco-manipulation. Built automated agent pipelines to generate high-fidelity robot training environments, verify scene and task usability end to end, align simulation with real physical settings, and synthesize cross-room trajectories across Unitree G1, RP1, and Luna platforms.</p>
+                    <p style="margin-bottom:10px; font-size:0.95rem; color:#555;" data-i18n="robohome_desc">Co-led RoboHome (open-sourced; Co-first Author, 2nd, CVPR 2027 submission), a whole-home simulation scene and motion generation platform for long-horizon loco-manipulation built on real floorplans and native-scale 3D assets. Delivers 20k+ interactive scenes with 120k+ assets, robot-first traversability verification with articulated doors/cabinets/drawers, 91.7% scene generation success rate (0.2% collision rate), out-of-the-box USD+JSON export to Isaac Sim, and 60k+ long-horizon trajectories across 6 task types on Unitree G1, RP1, and Luna.</p>
                     <div class="tags">
-                        <span class="tag">RoboHome</span>
+                        <a class="tag" href="https://arxiv.org/pdf/2611.37700" target="_blank" rel="noopener noreferrer">Paper (arXiv) <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
+                        <a class="tag" href="https://roboparty.github.io/RoboHome" target="_blank" rel="noopener noreferrer">Project Page <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
+                        <a class="tag" href="https://github.com/Roboparty/RoboHome" target="_blank" rel="noopener noreferrer">GitHub <i class="fas fa-external-link-alt" style="font-size:0.65rem;"></i></a>
                         <span class="tag">Humanoid</span>
                         <span class="tag">Loco-Manipulation</span>
+                        <span class="tag">Isaac Sim</span>
                         <span class="tag">Benchmark Generation</span>
                         <span class="tag">Agent</span>
                         <span class="tag">VLA</span>
@@ -537,8 +544,8 @@
                 major_1: "智能制造工程（本科主修）| 机械与航空航天工程学院", major_2: "计算机科学与技术（本科辅修）| 计算机科学与技术学院",
                 intact_name: "INTACT & INTACT2Real", intact_meta: "世界模型 / 双臂操作 Sim2Real",
                 intact_desc: "参与 INTACT 科研项目，在 RoboTwin 2.0 与 PiPER 平台上构建面向双臂操作的 JEPA-WAM Sim2Real 系统（INTACT2Real），并参与 INTACT Real2Sim 数据采集与验证工作。",
-                robohome_name: "RoboHome", robohome_meta: "人形场景与动作生成 · CVPR 2027 在投",
-                robohome_desc: "共同主导 RoboHome 项目（论文已投稿 CVPR 2027，共同第一作者，第二），构建面向人形机器人长程移动操作的全屋仿真场景与动作/轨迹生成框架。设计自动化 Agent 流程，实现高保真机器人训练环境的端到端生成、场景与任务可用性验证以及仿真与真实物理环境对齐，并在 Unitree G1、RP1 与 Luna 等平台上完成跨房间长程轨迹生成。",
+                robohome_name: "RoboHome", robohome_meta: "人形场景与动作生成 · 已开源 · CVPR 2027 在投",
+                robohome_desc: "共同主导面向机器人长程操作的全屋仿真场景与动作生成平台 RoboHome（已开源；论文已投稿 CVPR 2027，共同第一作者，第二）：基于真实住宅户型与原生尺寸 3D 资产构建 2 万+ 可交互全屋场景与 12 万+ 真实比例资产，通过机器人优先通路预校验并支持门/柜体/抽屉可开合交互，场景生成成功率达 91.7%（物体碰撞率仅 0.2%），支持 USD+JSON 一键导入 Isaac Sim，配套 6 万+ 长程轨迹数据集（覆盖 6 类任务，适配 Unitree G1、RP1 与 Luna）。",
                 pistar_name: "VLC (PiStar)", pistar_meta: "闭环机器人学习 / VLA / VLM",
                 pistar_desc: "参与闭环机器人学习框架 VLC (PiStar) 的研发工作：在 LIBERO 仿真环境中完成示范数据的 LeRobot 格式转换、策略训练与 rollout 数据采集、基于 VLM 的价值建模与优势标注，以及策略迭代微调；框架同时支持 Piper 与 RealMan 等真实机器人平台。",
                 proj_title: "研究与项目",
@@ -557,8 +564,8 @@
                 major_1: "B.S. in Intelligent Manufacturing Engineering, School of Mechanical and Aerospace Engineering.", major_2: "Minor in Computer Science and Technology, School of Computer Science and Technology.",
                 intact_name: "INTACT & INTACT2Real", intact_meta: "World Models / Dual-Arm Sim2Real",
                 intact_desc: "Participated in the INTACT project and built INTACT2Real, a JEPA-WAM Sim2Real system for dual-arm manipulation built on RoboTwin 2.0 and PiPER, while also contributing to INTACT Real2Sim data collection and validation.",
-                robohome_name: "RoboHome", robohome_meta: "Humanoid Scene & Motion Generation · CVPR 2027 (Under Review)",
-                robohome_desc: "Co-led RoboHome (Co-first Author, 2nd), a whole-home simulation scene and motion/trajectory generation framework for humanoid long-horizon loco-manipulation. Built automated agent pipelines to generate high-fidelity robot training environments, verify scene and task usability end to end, align simulation with real physical settings, and synthesize cross-room trajectories across Unitree G1, RP1, and Luna platforms.",
+                robohome_name: "RoboHome", robohome_meta: "Humanoid Scene & Motion Generation · Open-Source · CVPR 2027 (Under Review)",
+                robohome_desc: "Co-led RoboHome (open-sourced; Co-first Author, 2nd, CVPR 2027 submission), a whole-home simulation scene and motion generation platform for long-horizon loco-manipulation built on real floorplans and native-scale 3D assets. Delivers 20k+ interactive scenes with 120k+ assets, robot-first traversability verification with articulated doors/cabinets/drawers, 91.7% scene generation success rate (0.2% collision rate), out-of-the-box USD+JSON export to Isaac Sim, and 60k+ long-horizon trajectories across 6 task types on Unitree G1, RP1, and Luna.",
                 pistar_name: "VLC (PiStar)", pistar_meta: "Closed-Loop Robot Learning / VLA / VLM",
                 pistar_desc: "Worked on the VLC (PiStar) closed-loop robot learning framework. Built a LIBERO workflow spanning demonstration-data conversion to the LeRobot format, policy training and rollout collection, VLM-based value modeling and advantage labeling, and iterative policy fine-tuning, with support extending to Piper and RealMan physical robot platforms.",
                 proj_title: "Research & Projects", proj_1_name: "Zero-Shot Industrial Defect Detection", proj_1_desc: "Led literature review, model design, and implementation for zero-shot defect detection. The work builds on AnoVL/AnoCLIP+ with prompt templates and adapter-based optimization; one related invention patent application has passed first-stage review.",
